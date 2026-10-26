@@ -60,7 +60,8 @@
 | D. PaddleOCR 공식 파이프라인 | 레이아웃 → 블록별 인식 | 표 결과 C와 동일. 쪽당 10~11초 |
 
 ## 실제 모델 선정 과정
-<img width="240" height="920" alt="image" src="https://github.com/user-attachments/assets/f4ed9935-ccc9-4221-a2b0-e122a521c3d0" />
+<img width="959" height="886" alt="image" src="https://github.com/user-attachments/assets/5252edcb-5a32-4743-8670-4a03ffeb1a15" />
+
 
 표의 구조와 텍스트 정확도가 상당히 높은 걸 확인할 수 있다.
 
