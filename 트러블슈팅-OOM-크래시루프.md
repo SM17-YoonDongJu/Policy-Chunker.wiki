@@ -1,6 +1,6 @@
 > **기간** 2026-10-15 ~ 10-20 · **근거** [이슈 #70](https://github.com/SM17-YoonDongJu/Policy-Chunker/issues/70) · **조치** [PR #71](https://github.com/SM17-YoonDongJu/Policy-Chunker/pull/71)
 
-chunker 파드가 닷새 동안 **OOMKilled로 111회 재시작**하며 사이클이 멈춰 있던 사건. 메모리 누수의 원인 규명과, "OOM은 기록을 남기지 못한다"는 구조적 문제의 수선 기록이다.
+chunker 파드가 닷새 동안 **OOMKilled로 인해 지속적으로 재시작**하며 사이클이 멈춰 있던 사건. 메모리 누수의 원인 규명과, "OOM은 기록을 남기지 못한다"는 구조적 문제의 수선 기록이다.
 
 ## 1. 증상
 
